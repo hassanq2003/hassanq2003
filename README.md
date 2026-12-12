@@ -9,6 +9,16 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 
 ---
 
+## 🙋 About me
+
+- 👀 I'm interested in game development
+- 🌱 I'm currently learning Unity
+- 💞️ I'm looking to collaborate on game development projects
+- 📫 How to reach me: Instagram
+- ⚡ Fun fact: I love to play football and cricket
+
+---
+
 ## 🛠️ Skills
 
 **Languages**
