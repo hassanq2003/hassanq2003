@@ -88,7 +88,7 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hassanq2003&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues&include_all_commits=true" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=hassanq2003&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues" height="165" alt="GitHub stats"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanq2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=shaderlab,hlsl" height="165" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=hassanq2003&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
