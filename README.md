@@ -1,8 +1,16 @@
 <div align="center">
 
-# Hi, I'm Hassan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Hassan%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%40%20FAST-NUCES%20Islamabad&descAlignY=58&descSize=18" width="100%"/>
 
-**Software Engineering student at FAST-NUCES Islamabad**
+<a href="https://github.com/hassanq2003">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+%26+RAG+Systems+Builder+🤖;Multiplayer+App+Developer+🃏;Unity+%26+Browser+Game+Dev+🎮;Always+building+something+new+🚀" alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=hassanq2003&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/hassanq2003?label=Followers&style=flat&color=36BCF7" alt="followers" />
+</p>
+
 I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card game, browser games and Unity titles.
 
 </div>
@@ -130,8 +138,12 @@ A console Brick Breaker written entirely in **x86 Assembly**, for a Computer Org
 
 ---
 
+## 📊 GitHub Stats
+
 <div align="center">
 
 ⭐ Thanks for visiting! Check out a project above, and feel free to reach out.
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
