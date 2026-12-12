@@ -13,11 +13,15 @@
 
 I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card game, browser games and Unity titles.
 
+<img src="assets/highlights.svg" width="100%" alt="9 public projects, 3 languages UniGuide speaks, 26 passing tests in Rang, 50+ abilities in HordeBreak"/>
+
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🙋 About me
+
+<div align="center"><img src="assets/terminal.svg" width="720" alt="about.json: Hassan, Software Engineering at FAST-NUCES, builds RAG chatbots, multiplayer apps and games, learning Unity, open to game dev collaborations, enjoys football and cricket"/></div>
 
 - 👀 I'm interested in game development
 - 🌱 I'm currently learning Unity
@@ -25,9 +29,12 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 - 📫 How to reach me: Instagram
 - ⚡ Fun fact: I love to play football and cricket
 
+
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Skills
+
+<div align="center"><img src="assets/orbit.svg" width="640" alt="Tech orbit: Python, TypeScript, C#, JavaScript, FastAPI, React Native, Unity, FAISS, Django, Socket.io, Firebase, PyTorch"/></div>
 
 <p align="center"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=python,ts,js,cs,html,css&theme=dark" alt="Python, TypeScript, JavaScript, C#, HTML, CSS"/></p>
 
@@ -103,6 +110,8 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 
 <div align="center">
 
-⭐ Thanks for visiting! Check out a project above, and feel free to reach out.
+⭐ Check out a project above, and feel free to reach out.
 
 </div>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
