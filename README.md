@@ -142,6 +142,21 @@ A console Brick Breaker written entirely in **x86 Assembly**, for a Computer Org
 
 <div align="center">
 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hassanq2003&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanq2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=hassanq2003&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassanq2003&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=hassanq2003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+
+</div>
+
+---
+
+<div align="center">
+
 ⭐ Thanks for visiting! Check out a project above, and feel free to reach out.
 
 </div>
