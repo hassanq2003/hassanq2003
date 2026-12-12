@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="740" viewBox="0 0 1000 740">
+<rect x="3" y="3" width="994" height="734" rx="12" fill="#0b0221" stroke="#fede5d" stroke-width="4"/>
+<text x="24" y="40" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="24" fill="#fede5d">🎒 INVENTORY</text><text x="976" y="40" text-anchor="end" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#ff7edb">SLOTS 25/99</text>
+<text x="24" y="70" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#36f9f6">▸ WEAPONS · LANGUAGES</text><g transform="translate(24,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#ffb700" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#ffb700" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🐍</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Python</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#ffb700">LEGENDARY</text></g><g transform="translate(146,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.37s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">📘</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">TypeScript</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(268,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.74s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">⚡</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">JavaScript</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(390,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.11s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🎯</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">C#</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(512,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#ffb700" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.48s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#ffb700" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🧬</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">x86 ASM</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#ffb700">LEGENDARY</text></g><g transform="translate(634,84)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#9aa4b2" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.85s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#9aa4b2" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🌐</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">HTML5</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#9aa4b2">COMMON</text></g><text x="24" y="230" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#36f9f6">▸ MAGIC · AI / ML</text><g transform="translate(24,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#ffb700" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#ffb700" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🔮</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">RAG</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#ffb700">LEGENDARY</text></g><g transform="translate(146,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.37s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🧭</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">FAISS</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(268,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.74s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🗃️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">ChromaDB</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(390,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.11s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🤗</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="11" fill="#fff">Transformers</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(512,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.48s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🔥</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">PyTorch</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(634,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.85s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🎙️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Whisper</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(756,244)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.02s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🤖</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">LLM APIs</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><text x="24" y="390" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#36f9f6">▸ GEAR · WEB, MOBILE, BACKEND</text><g transform="translate(24,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">📱</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="11" fill="#fff">React Native</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(146,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.37s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🚀</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Expo</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(268,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.74s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">⚛️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">React+Vite</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(390,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.11s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">⚙️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">FastAPI</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(512,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.48s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🎸</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Django</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(634,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.85s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🔌</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Socket.io</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(756,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.02s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🔥</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Firebase</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(878,404)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#9aa4b2" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.39s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#9aa4b2" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">☁️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Render</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#9aa4b2">COMMON</text></g><text x="24" y="550" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#36f9f6">▸ ENGINES &amp; TOOLS</text><g transform="translate(24,564)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#ffb700" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#ffb700" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🎮</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Unity</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#ffb700">LEGENDARY</text></g><g transform="translate(146,564)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#c050ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.37s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#c050ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🕹️</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="11" fill="#fff">Canvas games</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#c050ff">EPIC</text></g><g transform="translate(268,564)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#36a3ff" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="0.74s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#36a3ff" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🌿</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">Git</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#36a3ff">RARE</text></g><g transform="translate(390,564)"><rect width="112" height="112" rx="8" fill="#140a33" stroke="#9aa4b2" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.2s" begin="1.11s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="100" height="100" rx="5" fill="#9aa4b2" opacity=".08"/>
+<text x="56.0" y="50" text-anchor="middle" font-size="34">🧰</text>
+<text x="56.0" y="80" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">VS Code</text>
+<text x="56.0" y="99" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="10" fill="#9aa4b2">COMMON</text></g><rect x="24" y="704" width="14" height="14" fill="#ffb700"/><text x="46" y="716" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">LEGENDARY</text><rect x="194" y="704" width="14" height="14" fill="#c050ff"/><text x="216" y="716" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">EPIC</text><rect x="364" y="704" width="14" height="14" fill="#36a3ff"/><text x="386" y="716" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">RARE</text><rect x="534" y="704" width="14" height="14" fill="#9aa4b2"/><text x="556" y="716" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="13" fill="#fff">COMMON</text></svg>
