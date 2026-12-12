@@ -164,15 +164,6 @@ A console Brick Breaker written entirely in **x86 Assembly**, for a Computer Org
 </div>
 
 
-## 🐍 Snake Eats My Contributions
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanq2003/hassanq2003/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/hassanq2003/hassanq2003/output/github-snake.svg" alt="Snake eating contributions" />
-</picture>
-</div>
-
 <img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
 <div align="center">
