@@ -1,23 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Hassan%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%40%20FAST-NUCES%20Islamabad&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Player 1: Hassan, press start"/>
 
 <a href="https://github.com/hassanq2003">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+%26+RAG+Systems+Builder+🤖;Multiplayer+App+Developer+🃏;Unity+%26+Browser+Game+Dev+🎮;Always+building+something+new+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=FEDE5D&center=true&vCenter=true&width=760&height=50&lines=%3E+LOADING+PLAYER+DATA...;%3E+CLASS%3A+GAME+DEV+%2F+AI+ENGINEER;%3E+SPECIAL+MOVE%3A+RAG+CHATBOTS+%F0%9F%A4%96;%3E+CURRENT+WORLD%3A+UNITY+%26+BROWSER+GAMES+%F0%9F%8E%AE;%3E+READY+PLAYER+ONE%3F" alt="Typing intro" />
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=hassanq2003&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/hassanq2003?label=Followers&style=flat&color=36BCF7" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=hassanq2003&label=PLAYERS%20JOINED&color=ff3864&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/hassanq2003?label=PARTY%20MEMBERS&style=for-the-badge&color=36f9f6&labelColor=0b0221" alt="followers" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-72f1b8?style=for-the-badge&labelColor=0b0221" alt="online" />
 </p>
 
 I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card game, browser games and Unity titles.
 
 </div>
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-## 🙋 About me
+## 🕹️ Player Profile
+
+<div align="center"><img src="assets/player-card.svg" width="640" alt="Character sheet"/></div>
+
 
 - 👀 I'm interested in game development
 - 🌱 I'm currently learning Unity
@@ -25,11 +29,11 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 - 📫 How to reach me: Instagram
 - ⚡ Fun fact: I love to play football and cricket
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-## 🛠️ Skills
+## 🎒 Inventory (Skills)
 
-**Languages**
+**⚔️ Weapons (Languages)**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -37,7 +41,7 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 ![Assembly](https://img.shields.io/badge/Assembly%20(x86)-654FF0?logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 
-**AI / ML**
+**🔮 Magic (AI / ML)**
 ![RAG](https://img.shields.io/badge/RAG-retrieval--augmented%20generation-6E40C9)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61)
@@ -46,7 +50,7 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 ![Whisper](https://img.shields.io/badge/faster--whisper-412991)
 ![OpenAI API](https://img.shields.io/badge/OpenAI%20%2F%20OpenRouter%20%2F%20Groq-412991?logo=openai&logoColor=white)
 
-**Web, mobile & backend**
+**🛡️ Gear (Web, mobile & backend)**
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
 ![React](https://img.shields.io/badge/React%20%2B%20Vite-646CFF?logo=vite&logoColor=white)
@@ -56,19 +60,19 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black)
 
-**Game development**
+**🎮 Game engines**
 ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
 ![HTML5 Canvas](https://img.shields.io/badge/Browser%20games-HTML5%20%2B%20JS-E34F26)
 
-**Tools**
+**🧰 Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-## 🚀 Projects
+## 🗺️ Quest Log (Projects)
 
-### 🤖 AI
+### 🤖 World 1 · AI
 
 #### [UniGuide AI](https://github.com/hassanq2003/UniGuide-AI)
 A multilingual admissions assistant for FAST-NUCES Islamabad. It answers in **English, Urdu and Roman Urdu**, by text or voice, using only verified official sources. Every claim carries a citation and a "last verified" date, and when the sources don't cover a question it says so and gives the admissions office contact.
@@ -85,9 +89,9 @@ A Django web app where you upload a PDF and chat with it. It extracts the text, 
 
 `Python` `Django` `ChromaDB` `OpenRouter`
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-### 🃏 Apps
+### 🃏 World 2 · Apps
 
 #### [Rang](https://github.com/hassanq2003/rang)
 A real-time 4-player trump card game for **Android, iOS and the web**: two teams, a secret trump suit and 13 rounds.
@@ -99,9 +103,9 @@ A real-time 4-player trump card game for **Android, iOS and the web**: two teams
 
 `TypeScript` `React Native` `Expo` `Socket.io` `Firebase` `Render`
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-### 🎮 Games
+### 🎮 World 3 · Games
 
 #### [HordeBreak](https://github.com/hassanq2003/HordeBreak)
 A browser horde-survival shooter with nothing to install.
@@ -136,29 +140,46 @@ A console Brick Breaker written entirely in **x86 Assembly**, for a Computer Org
 
 `Assembly`
 
----
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hassanq2003&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanq2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://streak-stats.demolab.com?user=hassanq2003&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassanq2003&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=hassanq2003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
-
-</div>
-
----
+## 📊 High Scores
 
 <div align="center">
 
-⭐ Thanks for visiting! Check out a project above, and feel free to reach out.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hassanq2003&show_icons=true&theme=radical&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanq2003&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=hassanq2003&theme=radical&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassanq2003&theme=redical&hide_border=true&area=true" width="100%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+## 🏆 Achievements Unlocked
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hassanq2003&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
+
+</div>
+
+
+## 🐍 Snake Eats My Contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanq2003/hassanq2003/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/hassanq2003/hassanq2003/output/github-snake.svg" alt="Snake eating contributions" />
+</picture>
+</div>
+
+<img src="assets/pacman-divider.svg" width="100%" alt=""/>
+
+<div align="center">
+
+<img src="assets/game-over.svg" width="100%" alt="Game over? Insert coin to continue"/>
+
+⭐ Thanks for playing! Check out a quest above, and feel free to reach out.
+
+</div>
+

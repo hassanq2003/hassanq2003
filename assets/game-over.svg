@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
+<rect width="1200" height="160" rx="14" fill="#0b0221"/>
+<text x="600" y="70" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="52" fill="#ff3864" letter-spacing="8">GAME OVER?</text>
+<text x="600" y="112" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="22" fill="#fede5d" letter-spacing="3">INSERT COIN TO CONTINUE<animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></text>
+<text x="600" y="142" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="bold" font-size="16" fill="#36f9f6">CONTINUE? 9 … 8 … 7 …  ⭐ star a repo to respawn</text>
+</svg>
