@@ -12,9 +12,9 @@
   <a href="https://www.instagram.com/qureshi.hassan3/"><img src="https://img.shields.io/badge/Instagram-qureshi.hassan3-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card game, browser games and Unity titles.
+I build AI systems, mobile apps, and games: RAG chatbots, real-time card games, a restaurant ordering app, browser games and Unity titles.
 
-<img src="assets/highlights.svg" width="100%" alt="9 public projects, 3 languages UniGuide speaks, 26 passing tests in Rang, 50+ abilities in HordeBreak"/>
+<img src="assets/highlights.svg" width="100%" alt="10 public projects, 3 languages UniGuide speaks, 28 passing tests in Rang, 50+ abilities in HordeBreak"/>
 
 </div>
 
@@ -48,6 +48,10 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 
 **Web, mobile &amp; backend**<br/><br/>
 <img src="https://skillicons.dev/icons?i=react,vite,fastapi,django,nodejs,firebase&theme=dark" alt="React, Vite, FastAPI, Django, Node.js, Firebase"/>
+<br/>
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Reanimated-6E40C9?style=for-the-badge" alt="Reanimated"/>
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
 
 **Game dev &amp; tools**<br/><br/>
 <img src="https://skillicons.dev/icons?i=unity,git,github,vscode&theme=dark" alt="Unity, Git, GitHub, VS Code"/>
@@ -69,6 +73,7 @@ I build AI systems, multiplayer apps, and games: RAG chatbots, a real-time card 
 
 <p align="center">
   <a href="https://github.com/hassanq2003/rang"><img src="assets/card-rang.svg" width="49%" alt="rang"/></a>
+  <a href="https://github.com/hassanq2003/restaurant-order-app"><img src="assets/card-restaurant-order-app.svg" width="49%" alt="Saffron &amp; Smoke restaurant ordering app"/></a>
 </p>
 
 ### 🎮 Games
